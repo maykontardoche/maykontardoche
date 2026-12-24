@@ -24,7 +24,7 @@
 
 <br/>
 
-Programo desde 2008. Hoje trabalho com produto web de ponta a ponta: banco, API, front e deploy. Faço sistemas para clientes, bots de Discord pela minha marca, a Infinity Applications, e mods para servidores de DayZ.
+Programo desde 2008. Hoje trabalho com produto web de ponta a ponta: banco, API, front, back e deploy . Faço sistemas para o governo e tenho clientes de bots de Discord pela minha marca, a Infinity Applications, e mods para servidores de DayZ.
 
 Quase todo o meu código é privado, porque é de cliente ou de produto. Aqui está o que dá para mostrar.
 
